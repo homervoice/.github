@@ -30,7 +30,7 @@ Homer uses the apps on your phone for you. You say what you need, Homer finds th
 
 ## Who it is for
 
-| | |
+| For | How Homer helps |
 | --- | --- |
 | **Older adults** | Everyday tasks without learning a new app for each one. |
 | **Blind and low-vision people** | Homer reads every detail aloud and waits for a clear yes. |
